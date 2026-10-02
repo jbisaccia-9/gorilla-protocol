@@ -217,6 +217,23 @@ Preserve enough context for a new session to resume without paying to rediscover
 
 ## Acceptance And Next Milestone
 
+### Linux checkpoint: 2026-10-02
+
+- The coastal PR was merged to `main` at `ff1cdcd`. Continued work is isolated on
+  `codex/linux-coastal-integration`.
+- Blender 5.2.2 LTS opened the canonical scene and reproduced the recorded checks:
+  3 cameras, 12 lights, both guards, gorilla hands, banana charm, no external
+  images, and 1,302,916 evaluated triangles. The canonical `.blend` was not saved.
+- Commit `fc306d3` exports one source-derived environment package at
+  `Art/Exports/Environment/CoastalStair_A`: 2,592 render triangles, two baked
+  source materials, twelve UCX colliders, module-only source, FBX, and measured
+  report. Unreal import, collision behavior, UV seams, and texel density remain
+  unverified until the official Lyra project is available.
+- Unreal Engine 5.8.1, Vulkan, Git LFS, and the discrete GPU were verified on the
+  Linux workstation. The official Lyra Starter Game is still absent, so Gate A is
+  blocked. Do not substitute the retired prototype or describe the asset export as
+  playable progress.
+
 Follow [Playability Gate](PLAYABILITY_GATE.md): official Lyra first, then one
 Gorilla combat-room/encounter conversion, then a complete short coastal objective
 loop. Do not build a full campaign, multiplayer service, new browser engine, or
