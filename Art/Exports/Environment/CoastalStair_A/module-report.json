@@ -1,0 +1,83 @@
+{
+  "asset": "SM_CoastalStair_A",
+  "source_scene": "Art/CoastalSlice/Gorilla_Coastal_Encounter.blend",
+  "source_scene_sha256_before_extraction": "3d5ecf837963bd1c0936dc05bb58d18f1da4fd9915dd7e29e2de18cf21e5c9fd",
+  "source_collection": "01 | Walkable terraces and cover",
+  "source_objects": [
+    "Stair tread",
+    "Stair tread.001",
+    "Stair tread.002",
+    "Stair tread.003",
+    "Stair tread.004",
+    "Stair tread.005",
+    "Stair tread.006",
+    "Stair tread.007",
+    "Stair tread.008",
+    "Stair tread.009",
+    "Stair tread.010",
+    "Stair tread.011",
+    "Stair riser",
+    "Stair riser.001",
+    "Stair riser.002",
+    "Stair riser.003",
+    "Stair riser.004",
+    "Stair riser.005",
+    "Stair riser.006",
+    "Stair riser.007",
+    "Stair riser.008",
+    "Stair riser.009",
+    "Stair riser.010",
+    "Stair riser.011"
+  ],
+  "extraction": "evaluated duplicates; source untouched; joined and UV-atlased in export copy",
+  "units": "meters",
+  "orientation": "+Z up",
+  "dimensions_m": [
+    4.0,
+    4.0217,
+    2.49
+  ],
+  "render_mesh": {
+    "objects": 1,
+    "vertices": 1344,
+    "triangles": 2592,
+    "material_slots": 2,
+    "source_materials": [
+      "GP_Coping",
+      "GP_WetLimestone"
+    ]
+  },
+  "collision": {
+    "scheme": "12 simple step-profile boxes with Unreal UCX names",
+    "objects": 12,
+    "vertices": 96,
+    "triangles": 144,
+    "plan": "Retain custom collision; verify Lyra CharacterMovement step-up behavior."
+  },
+  "textures": {
+    "resolution": [
+      1024,
+      1024
+    ],
+    "base_color": "T_CoastalStair_BaseColor.png",
+    "normal": "T_CoastalStair_Normal.png",
+    "orm": "T_CoastalStair_ORM.png",
+    "packing": "R=AO G=roughness B=metallic",
+    "method": "baked from copied GP_Coping and GP_WetLimestone source graphs"
+  },
+  "bake_limitations": [
+    "Source uses Object-coordinate procedural shaders and lacks production texture UVs.",
+    "Extraction creates a smart-UV atlas; seams and texel density need in-engine review.",
+    "Metallic is zero because both source materials are non-metallic."
+  ],
+  "validation": {
+    "status": "PASS",
+    "checks": [
+      "module-only blend reopened in Blender 5.2.2",
+      "13 scene objects: one render mesh and 12 UCX colliders",
+      "2592 render triangles, two source-material slots, and one UV layer verified",
+      "three 1024 x 1024 final PNG maps verified",
+      "canonical SHA-256 unchanged after extraction"
+    ]
+  }
+}
