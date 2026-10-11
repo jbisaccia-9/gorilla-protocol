@@ -241,6 +241,38 @@ Preserve enough context for a new session to resume without paying to rediscover
   blocked. Do not substitute the retired prototype or describe the asset export as
   playable progress.
 
+### Linux checkpoint: 2026-10-11
+
+- The official Lyra Starter Game is now installed outside this repository and was
+  built against Epic's installed Unreal Engine 5.8.1. A map-limited Linux Shipping
+  package completed successfully with one monolithic IoStore container; the staged
+  executable matched the new stripped Shipping binary. Epic's installed engine
+  omits CSV profiler symbols from Shipping and does not support the Test
+  configuration, so measurements below use a separately staged Development
+  profiling package with the same corrected cooked content. No Epic sample content,
+  generated packages, machine paths, or raw logs are committed here.
+- The target was Ubuntu 26.04, an Intel Core i9-12900H, an NVIDIA GeForce RTX 4060,
+  driver 580.178.04, Vulkan SM6, 1920x1080 windowed output, software Lumen,
+  ray tracing disabled, all scalability groups at `0`, and TSR at 75 percent.
+- Gate A session 1 completed 100,000 frames over 732.06 seconds (12.20 minutes),
+  spanning three matches and two successful seamless restarts. No crash, fatal
+  error, missing-shader fallback, or package-integrity error was recorded. The
+  match-end gameplay-cue transform warning was nonfatal and play continued.
+- Gameplay-only results, excluding loading-screen intervals, were 136.64 FPS from
+  mean frame time, 99.989 percent of frames at or below 16.667 ms, GPU p95 7.306 ms,
+  game-thread p95 6.143 ms, and render-thread p95 6.759 ms. GPU performance passed,
+  but both CPU thread budgets are 6.000 ms. A visibility-octree experiment was
+  slower and was discarded; lowering TSR from 75 to 67 percent did not improve the
+  CPU-bound render result.
+- Gate A remains blocked. Sessions 2 and 3 were intentionally not run after the
+  first sustained session missed the fixed CPU budgets. Player-control coverage
+  also still needs an explicit hands-on check for movement, aim, fire, reload,
+  abilities, damage, death, and respawn. Do not integrate Gorilla code or content
+  until the hardware-driven performance decision is agreed and the complete Gate A
+  sequence passes. The next bounded action is to choose between a source-built,
+  profiler-enabled Shipping measurement or an explicitly revised CPU/preset target;
+  do not silently lower the acceptance bar.
+
 Follow [Playability Gate](PLAYABILITY_GATE.md): official Lyra first, then one
 Gorilla combat-room/encounter conversion, then a complete short coastal objective
 loop. Do not build a full campaign, multiplayer service, new browser engine, or
