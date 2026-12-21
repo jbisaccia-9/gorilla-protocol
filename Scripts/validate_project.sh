@@ -58,7 +58,7 @@ else
     -o -name '*.ps1' -o -name '*.ini' -o -name '*.json' -o -name '*.yml' \
     -o -name '*.yaml' -o -name '*.md' -o -name '*.csv' \) \
     -not -path './.git/*' -not -path './RawContent/*' -not -path './Content/*' \
-    -not -path './archive/*' -not -path './Scripts/validate*.sh')
+    -not -path './archive/*' -not -path './Scripts/*validate*.sh')
 fi
 
 if grep -RqIE --include='*.cpp' --include='*.h' \
